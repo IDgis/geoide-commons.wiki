@@ -1,4 +1,4 @@
-- Introduction
+- [[Introduction|Home]]
 - Components
   - [[MapView|components/map-view]]
   - [[Table of contents|components/toc]]
