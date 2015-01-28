@@ -1,5 +1,5 @@
 - [[Introduction|Home]]
-- Components
+- [[Components|components]]
   - [[MapView|components-map-view]]
   - [[Table of contents|components-toc]]
   - [[Print|components-print]]
