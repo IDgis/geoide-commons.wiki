@@ -1,0 +1,7 @@
+- Introduction
+- Components
+  - [[MapView|components/map-view]]
+  - [[Table of contents|components/toc]]
+  - [[Print|components/print]]
+  - [[Identify|components/identify]]
+  - [[Tools|components/tools]]
