@@ -1,0 +1,1 @@
+![Remote API architecture](https://raw.githubusercontent.com/wiki/IDgis/geoide-commons/images/remote-api-architecture.svg)
