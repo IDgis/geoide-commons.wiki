@@ -1,0 +1,1 @@
+![Remote API architecture](images/remote-api-architecture.svg)
