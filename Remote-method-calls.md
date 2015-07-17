@@ -37,3 +37,7 @@ The ``AkkaTransport`` sends arguments and return values as Akka messages, which 
 Geoide commons adopts the Reactive Streams specification for streaming large volumes of data. The specification is implemented using an Akka backing: a ``Publisher`` can be converted to an ``AkkaSerializablePublisher``, which is a Publisher implementation that is backed by an Akka actor. The reference to the actor backing the publisher can be transported over an Akka connection and communicated with from the remote end.
 
 The ``AkkaTransport`` automcatically wraps Publishers in arguments and return values as a ``AkkaSerializablePublisher`` and exchanges the references to the backing actors. Using this mechanism, the Reactive Streams specification can be used transparently between two JVM's over a remote Akka connection.
+
+## Special identify sequence diagram
+
+[![Special identify sequence diagram](https://raw.github.com/wiki/IDgis/geoide-commons/images/special-identify.png)](https://raw.github.com/wiki/IDgis/geoide-commons/images/special-identify.png)
