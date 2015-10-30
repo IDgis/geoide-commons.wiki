@@ -1,0 +1,1 @@
+Zie voor een beschrijving van dojo base de wiki van [IDgis/dojobase](https://github.com/IDgis/dojo-base/wiki)
