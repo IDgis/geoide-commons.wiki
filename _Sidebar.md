@@ -1,8 +1,0 @@
-- [[Introduction|Home]]
-- [[Components|components]]
-  - [[MapView]]
-  - [[Table of contents]]
-  - [[Print]]
-  - [[Identify]]
-  - [[Tools]]
-- [[Remote method calls]]
