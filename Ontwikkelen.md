@@ -21,9 +21,3 @@ In application.conf moet worden verwezen naar kaart- en layer- en servicesconfig
 
 De viewer kan vervolgens gestart worden met:
 ```gradlew --continuous :geoide-viewer:runPlayBinary```
-
-# Releasen
-
-Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide commons is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean uploadArtifacts`` uit om de applicatie te deployen naar Nexus. SNAPSHOT versie worden in Nexus overschreven een release versie (zonder SNAPSHOT) kan maar één keer naar Nexus worden geschreven. 
-Bij een nieuwe (niet snapshot release) moet er handmatig in GitHub een nieuwe release gemaakt worden.
-
