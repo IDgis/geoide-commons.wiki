@@ -2,7 +2,7 @@
 
 Welcome to the geoide-commons wiki!
 
-[[Ontwikkelen]]
-[[Testen]]
-[[Bouwen]]
-[[Releasen]]
+[[Ontwikkelen]] 
+[[Testen]] 
+Bouwen 
+Releasen 
