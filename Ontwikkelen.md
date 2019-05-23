@@ -2,6 +2,11 @@
 Zorg ervoor dat gradle goed is geconfigureerd. Kijk hiervoor op de [wiki van geoide5](https://github.com/IDgis/geoide5/wiki/Ontwikkelen#gradle).
 
 # Configuratie
+Er is een aantal configuratie bestanden aanwezig. 
+* geoide-viewer/conf/application.conf
+* geoide-app/src/main/resources/application.conf
+
+Let erop dat hier juiste waarden in staan. Vooral paden naar de composer en mappen op schijf.
 
 # Starten
 
