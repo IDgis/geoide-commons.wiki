@@ -1,4 +1,4 @@
-<div align="right"><A href="https://github.com/IDgis/geoide-develop/wiki">Overzicht</A></div>
+<div align="right"><A href="https://github.com/IDgis/geoide-develop/wiki">Geoide-overzicht</A></div>
 
 Welcome to the geoide-commons wiki!
 
