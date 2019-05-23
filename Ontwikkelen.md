@@ -23,7 +23,7 @@ Het geoide-commons project bestaat uit play modules en aantal pure java modules:
 
 #### Opzetten ontwikkel omgeving
 Check de master branch uit vanuit gitHub in de lokale IDE (bijv Eclipse). Zie verder 
-[[Build- en releaseinstructies]] om het project te kunnen builden
+[Build- en releaseinstructies](https://github.com/IDgis/geoide-develop/wiki/Build--en-releaseinstructies) om het project te kunnen bouwen.
 
 #### Testen in ontwikkel-omgeving
 
