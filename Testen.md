@@ -1,4 +1,4 @@
-#Testen in ontwikkel-omgeving
+# Testen in ontwikkel-omgeving
 
 De geoide-viewer module is bedoeld om nieuwe geoide-commons functionaliteit in een simpele viewer te kunnen testen. 
 Om de viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: `geoide-app`
